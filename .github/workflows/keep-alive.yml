@@ -1,0 +1,26 @@
+name: Keep alive
+
+# GitHub disables scheduled workflows after 60 days without repo activity.
+# The daily deploy rebuild depends on its schedule, so push an empty commit
+# monthly to keep it enabled. Pushes made with GITHUB_TOKEN don't trigger
+# other workflows, so this won't cause an extra deploy.
+
+on:
+  schedule:
+    - cron: '0 12 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  keep-alive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Push keep-alive commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: keep-alive commit"
+          git push
