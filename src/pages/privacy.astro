@@ -1,0 +1,163 @@
+---
+import Hero from '../components/Hero.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const lastUpdated = 'December 8, 2026';
+---
+
+<BaseLayout
+	title="Privacy Policy | Marcus Levine"
+	description="How this website handles your information."
+>
+	<div class="stack gap-20">
+		<main class="wrapper privacy">
+			<Hero title="Privacy Policy" tagline={`Last updated ${lastUpdated}`} />
+
+			<section class="content">
+				<p>
+					This website (marcuslevine.com) is operated by Chanterelle Services LLC ("I", "me",
+					"my"). This page explains what information the site handles and why. The short version:
+					I collect only what's needed to reply to you, book a call, or send you something you
+					asked for, and I don't sell your information.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Information you give me</h2>
+				<ul>
+					<li>
+						<strong>Contact form</strong> - your name, email and message. I use these to reply to
+						you. The form is processed by Web3Forms, which passes your message to my email.
+					</li>
+					<li>
+						<strong>Email signups</strong> (for example the field note or a webinar) - your name,
+						email, and which page or link you signed up from. I use these to send what you asked
+						for and occasional follow-ups. They're stored with MailerLite, my email provider, and
+						every email has an unsubscribe link.
+					</li>
+					<li>
+						<strong>Booking a call</strong> - when you book a discovery call through Cal.com, they
+						collect your name, email, time zone and anything you write in the booking form, and
+						share it with me. Cal.com's own privacy policy applies to what they collect.
+					</li>
+					<li>
+						<strong>Emailing me directly</strong> - I keep the correspondence so I can follow up.
+					</li>
+				</ul>
+				<p>
+					Please don't send sensitive information (for example health details) through the
+					contact form or a booking note. If it comes up, we can talk about it on a call.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Analytics</h2>
+				<p>
+					I use Umami, a privacy-focused analytics tool, to see which pages are visited and how
+					people find the site. It doesn't use cookies or track you across other sites, and I
+					don't use it to identify individual visitors. It records general information such as the
+					pages viewed, the referring site, browser and device type, and approximate location
+					(country or region).
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Cookies and local storage</h2>
+				<p>
+					The site doesn't set tracking or advertising cookies. It saves your light or dark theme
+					choice in your browser's local storage so the site remembers it. That setting stays on
+					your device. Embedded services, such as the Cal.com booking calendar, may set their own
+					cookies or storage when they load.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Who else handles your information</h2>
+				<p>
+					I use a few service providers to run the site and my business: Web3Forms (contact
+					form), MailerLite (email), Cal.com (scheduling), Umami (analytics), and my website host,
+					which may log technical details such as IP addresses to keep the site running and
+					secure. They process information only to provide those services. The site also links to
+					Instagram, Substack, LinkedIn, X and GitHub, which have their own privacy policies. I
+					may also share information if the law requires it.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>How long I keep it</h2>
+				<p>
+					I keep messages and signup details for as long as they're useful for the purpose you
+					gave them, then delete them. You can unsubscribe from emails at any time.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Your choices</h2>
+				<p>
+					You can ask me to see, correct or delete the personal information I hold about you, or
+					to stop emailing you, by writing to{' '}
+					<a href="mailto:marcus@marcuslevine.com">marcus@marcuslevine.com</a>. I'll respond as
+					soon as I can.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Children</h2>
+				<p>
+					This site and my services are for adults. I don't knowingly collect information from
+					anyone under 18.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Changes</h2>
+				<p>
+					If I change this policy, I'll update the date at the top of this page.
+				</p>
+			</section>
+
+			<section class="content">
+				<h2>Contact</h2>
+				<p>
+					Chanterelle Services LLC &middot;{' '}
+					<a href="mailto:marcus@marcuslevine.com">marcus@marcuslevine.com</a>
+				</p>
+			</section>
+		</main>
+	</div>
+</BaseLayout>
+
+<style>
+	.privacy {
+		display: flex;
+		flex-direction: column;
+		gap: 2.25rem;
+		max-width: 48rem;
+	}
+
+	.content {
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+		color: var(--gray-200);
+		font-size: var(--text-md);
+		line-height: 1.6;
+	}
+
+	.content h2 {
+		font-size: var(--text-xl);
+		color: var(--gray-0);
+	}
+
+	.content ul {
+		padding-inline-start: 1.25rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+
+	.content a {
+		text-decoration: underline;
+		text-underline-offset: 0.25em;
+	}
+</style>
